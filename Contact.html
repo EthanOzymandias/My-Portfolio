@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="styles.css">
+    <title>Contact - My Portfolio</title>
+</head>
+
+<body>
+    <header>
+        <h1>Contact Me</h1>
+        <p>This would be the three main ways to contact me!</p>
+        <img src="Assets/Phone.png" alt="Photo of a phone" height="200" width="200">
+    </header>
+
+<nav>
+   <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="Contact.html">Contact</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="theWeather.html">Weather</a></li>
+   </ul>
+</nav>
+
+    <main>
+        <section>
+            <h2>Ways of Contact</h2>
+
+            <div class="contact-container">
+                <div class="contact-box">
+                    <h3>Phone</h3>
+                    <p>(775) 636-3416</p>
+                </div>
+
+                <div class="contact-box">
+                    <h3>Email</h3>
+                    <p><a href="mailto:ecleven@my.madonna.edu">ecleven@my.madonna.edu</a></p>
+                </div>
+
+                <div class="contact-box">
+                    <h3>Social Media</h3>
+                    <p>Insta | @ethan_jus_chillin</p>
+                </div>
+            </div>
+        </section>
+
+          <section>
+    
+<section>
+    <div class="form-box">
+        <h2>Send Me a Message</h2>
+        <form id="contactForm" action="/submit_form" method="post">
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" ><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email"><br><br>
+
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="5" cols="30" ></textarea><br><br>
+
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+</section>
+
+<p id="responseMessage" style="color: green; text-align: center;"></p>
+
+        <section>
+            <img id="Signature_photo" src="Assets/Signature.png" alt="Signature Photo" height="300" width="300">
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Ethan John Cleven</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
